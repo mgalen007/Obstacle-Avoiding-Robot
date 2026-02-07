@@ -1,8 +1,8 @@
-# 🤖 Obstacle-Avoiding Robot
+# Obstacle-Avoiding Robot
 
 A fully autonomous 2-wheeled robot built with an Arduino UNO and the L293D Motor Shield. This robot uses an ultrasonic sensor mounted on a servo motor to navigate through environments, backing up when it gets stuck and scanning for the best path forward.
 
-## 🛠️ Components
+## Components
 
 - **Microcontroller**: Arduino UNO
 - **Motor Driver**: L293D Motor Driver Shield
@@ -12,7 +12,7 @@ A fully autonomous 2-wheeled robot built with an Arduino UNO and the L293D Motor
 - **Sensor**: HC-SR04 Ultrasonic Sensor (Trig: A0, Echo: A1)
 - **Power**: 3x 18650 Li-ion Batteries (~11.1V - 12.6V)
 
-## 🔌 Pinout
+## Pinout
 
 The L293D Shield simplifies wiring. Ensure connections match the following:
 
@@ -26,9 +26,9 @@ The L293D Shield simplifies wiring. Ensure connections match the following:
 | Battery (+)        | M+                    | External power input |
 | Battery (-)        | GND                   | Common ground        |
 
-> **⚠️ IMPORTANT**: Remove the PWR Jumper on the shield if powering the Arduino via USB while batteries are connected to prevent damage.
+> **IMPORTANT**: Remove the PWR Jumper on the shield if powering the Arduino via USB while batteries are connected to prevent damage.
 
-## 🧠 Navigation Logic
+## Navigation Logic
 
 The robot follows a "Scan-Decide-Act" loop:
 
@@ -39,7 +39,7 @@ The robot follows a "Scan-Decide-Act" loop:
 4. **Compare** – Arduino compares distance readings from both sides
 5. **Turn** – Robot turns toward the most open space and resumes forward movement
 
-## 💻 Installation & Setup
+## Installation & Setup
 
 ### Required Libraries
 
